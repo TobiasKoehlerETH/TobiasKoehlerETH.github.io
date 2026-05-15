@@ -17,9 +17,9 @@ export interface CVData {
     dateOfBirth: string
     address: string
     city: string
-    country: string
     mobile: string
     email: string
+    github: string
     linkedin: string
   }
   experience: Array<{
@@ -71,11 +71,11 @@ export const cvData: CVData = {
   
   contact: {
     dateOfBirth: "",
-    address: "",
+    address: "Switzerland",
     city: "",
-    country: "Switzerland",
     mobile: "",
     email: "145344246+TobiasKoehlerETH@users.noreply.github.com",
+    github: "github.com/TobiasKoehlerETH",
     linkedin: "www.linkedin.com/in/tkoehler-eth"
   },
   
