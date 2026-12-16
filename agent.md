@@ -3,6 +3,18 @@
 Personal CV site (Next.js 15 static export, Tailwind CSS 4). See `README.md` for commands and
 structure. Content changes belong in `src/data/cvData.ts` only.
 
+## To-do
+
+1. Keep contact details country-level: address is `Switzerland`, and date of birth stays off the site.
+2. After layout changes, confirm the printed CV still fits one A4 page (`npm run build`, then print preview).
+
+## Design decisions
+
+- Date of birth is not a field. `ContactInfo` does not render a birth-date row, icon, or label.
+- The address row stays (map pin, "Address" label) and the value is the country only.
+- Content edits still belong in `src/data/cvData.ts`. Removing a contact row also requires `ContactInfo` and `CVLayout`.
+- The PDF download is `window.print()` of this page. There is no separate PDF file in the repo. `out/` is gitignored; GitHub Pages builds from source on push to `main`.
+
 ## Design rules
 
 - Black and white, minimal text, technical look. No accent colours.

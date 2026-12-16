@@ -13,7 +13,6 @@ export interface CVData {
     profileImage?: string
   }
   contact: {
-    dateOfBirth: string
     address: string
     email: string
     github: string
@@ -65,7 +64,6 @@ export const cvData: CVData = {
   },
   
   contact: {
-    dateOfBirth: "",
     address: "Switzerland",
     email: "145344246+TobiasKoehlerETH@users.noreply.github.com",
     github: "github.com/TobiasKoehlerETH",

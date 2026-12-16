@@ -9,7 +9,6 @@
 
 import React from "react"
 import { 
-  Calendar, 
   MapPin, 
   Mail, 
   Github,
@@ -18,9 +17,7 @@ import {
 } from "lucide-react"
 
 interface ContactInfoProps {
-  /** Date of birth */
-  dateOfBirth: string
-  /** Physical address */
+  /** Location, shown as country only */
   address: string
   /** Email address */
   email: string
@@ -31,7 +28,6 @@ interface ContactInfoProps {
 }
 
 export const ContactInfo = ({
-  dateOfBirth,
   address,
   email,
   github,
@@ -42,12 +38,6 @@ export const ContactInfo = ({
    * Contact information items with icons, labels, values, and optional links
    */
   const contactItems = [
-    { 
-      icon: Calendar, 
-      label: "Date of Birth", 
-      value: dateOfBirth,
-      isClickable: false
-    },
     { 
       icon: MapPin, 
       label: "Address", 

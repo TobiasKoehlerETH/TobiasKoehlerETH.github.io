@@ -69,7 +69,6 @@ export const CVLayout = ({ data }: CVLayoutProps): React.ReactElement => {
         {/* Contact Information */}
         <div className="bg-muted p-6 mb-8">
           <ContactInfo
-            dateOfBirth={data.contact.dateOfBirth}
             address={data.contact.address}
             email={data.contact.email}
             github={data.contact.github}
